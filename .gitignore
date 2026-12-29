@@ -3,3 +3,4 @@ offline/
 __pycache__/
 *.zip
 .env
+salida-g5/

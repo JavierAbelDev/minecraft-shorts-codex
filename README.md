@@ -72,3 +72,11 @@ Si ya tienes ambos ZIP originales, añade `--offline offline` al comando y coló
 
 Para comprobar el máster ejecuta `python skills/tee-minecraft-studio/scripts/revisar.py final.mp4`. Requiere FFmpeg y ffprobe. Para los extractos de esta galería añade `--clip`.
 
+
+## Dentro del taller de G5
+
+[![Utilería de G5 en Blender](skills/tee-minecraft-blender/g5/Blender_G5.png)](skills/tee-minecraft-blender/SKILL.md)
+
+[Reglas y reconstrucción en Blender](skills/tee-minecraft-blender/SKILL.md) · [Metadatos de los 32 planos](skills/tee-minecraft-blender/g5/referencias.json) · [Comparación de pases](skills/tee-minecraft-blender/g5/pasos.jpg)
+
+El generador reconstruye la utilería con los paquetes instalados localmente. El catálogo incluye medidas de cinco mallas, referencias de UV, posición de cámara, objetivo y campo de visión. El personaje del canal y la escena completa se muestran como referencia visual.
