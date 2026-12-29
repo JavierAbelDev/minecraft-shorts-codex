@@ -1,19 +1,13 @@
-# Minecraft Shorts con Codex
+[![Minecraft Shorts con Codex · De la idea al plano final](media/portada.jpg)](#tráiler)
 
-**De una idea a un corto vertical de Tee.** Esta skill guía a Codex para escribir la historia, planear los cortes, animar en 3D y revisar el montaje en pantalla pequeña.
+<p align="center">
+  <a href="#instalar-en-codex"><b>Instalar las 4 skills</b></a>　•　
+  <a href="#tráiler">Ver el tráiler</a>　•　
+  <a href="https://www.youtube.com/@Nexus_play77-r4q">YouTube</a>　•　
+  <a href="skills/tee-minecraft-studio/SKILL.md">Leer la guía</a>
+</p>
 
-[YouTube · Nexus_play77](https://www.youtube.com/@Nexus_play77-r4q) · [Javier Abel](https://github.com/JavierAbelDev) · [Leer la skill](skills/tee-minecraft-studio/SKILL.md)
-
-## Tres planos, tres decisiones
-
-| G2 · La antorcha y la netherita | G3 · Un millón de diamantes | G5 · Tres diamantes y una pared de vidrio |
-|:---:|:---:|:---:|
-| [![Tee bajo luz cálida](media/g2.jpg)](media/g2.mp4) | [![Tee frente al cofre](media/g3.jpg)](media/g3.mp4) | [![Tee compara dos bloques](media/g5.jpg)](media/g5.mp4) |
-| [Ver la reacción](media/g2.mp4) | [Ver la profundidad](media/g3.mp4) | [Ver la elección](media/g5.mp4) |
-
-Pulsa una imagen para abrir su MP4. Son extractos de ocho segundos sin audio. Si GitHub solo muestra el archivo, pulsa **Download raw file**.
-
-En G5, el vidrio deja ver la cara de Tee mientras el bloque oscuro tapa parte del encuadre. Esa diferencia cuenta la decisión incluso con el sonido apagado. El corto completo tiene 32 planos en 50,85 segundos. Usé Blender para la utilería, Three.js para la escena y Kokoro para la voz.
+**Tee pidió una casa a prueba de explosiones. Se olvidó de pedir una puerta.** Mira el [anuncio de 48 segundos](#tráiler) y prueba el mismo proceso con tu propia historia. Aquí tienes las cuatro skills que guían a Codex desde la primera línea del guion hasta el MP4 con voz y subtítulos.
 
 ## Instalar en Codex
 
@@ -55,6 +49,17 @@ El comando imprime los intervalos en fotogramas y detecta huecos o solapamientos
 
 Proyecto independiente de Javier Abel. Sin afiliación con Mojang ni Microsoft.
 
+## Tres planos, tres decisiones
+
+| G2 · La antorcha y la netherita | G3 · Un millón de diamantes | G5 · Tres diamantes y una pared de vidrio |
+|:---:|:---:|:---:|
+| [![Tee bajo luz cálida](media/g2.jpg)](media/g2.mp4) | [![Tee frente al cofre](media/g3.jpg)](media/g3.mp4) | [![Tee compara dos bloques](media/g5.jpg)](media/g5.mp4) |
+| [Ver la reacción](media/g2.mp4) | [Ver la profundidad](media/g3.mp4) | [Ver la elección](media/g5.mp4) |
+
+Pulsa una imagen para abrir su MP4. Son extractos de ocho segundos sin audio. Si GitHub solo muestra el archivo, pulsa **Download raw file**.
+
+En G5, el vidrio deja ver la cara de Tee mientras el bloque oscuro tapa parte del encuadre. Esa diferencia cuenta la decisión incluso con el sonido apagado. El corto completo tiene 32 planos en 50,85 segundos. Usé Blender para la utilería, Three.js para la escena y Kokoro para la voz.
+
 ## Recursos de G5
 
 Desde la raíz del proyecto descargado, ejecuta con Python 3.9+ o pide a Codex que lo haga. Requiere Internet la primera vez.
@@ -80,3 +85,13 @@ Para comprobar el máster ejecuta `python skills/tee-minecraft-studio/scripts/re
 [Reglas y reconstrucción en Blender](skills/tee-minecraft-blender/SKILL.md) · [Metadatos de los 32 planos](skills/tee-minecraft-blender/g5/referencias.json) · [Comparación de pases](skills/tee-minecraft-blender/g5/pasos.jpg)
 
 El generador reconstruye la utilería con los paquetes instalados localmente. El catálogo incluye medidas de cinco mallas, referencias de UV, posición de cámara, objetivo y campo de visión. El personaje del canal y la escena completa se muestran como referencia visual.
+
+## Tráiler
+
+[![Reproducir el tráiler de Minecraft Shorts con Codex](media/trailer.jpg)](https://github.com/JavierAbelDev/minecraft-shorts-codex/raw/refs/heads/main/media/promo.mp4)
+
+**[Ver o descargar el MP4](https://github.com/JavierAbelDev/minecraft-shorts-codex/raw/refs/heads/main/media/promo.mp4)** · 48 segundos · Voz sintética en español y subtítulos
+
+Una casa de madera, un búnker de obsidiana y una prueba que se sale de control. El anuncio tiene animación 3D original y una recreación de la interfaz de Codex. Los tres clips de la galería son ejemplos independientes.
+
+[Instalar en Codex](#instalar-en-codex) · [Más historias de Tee](https://www.youtube.com/@Nexus_play77-r4q) · [Javier Abel](https://github.com/JavierAbelDev)
