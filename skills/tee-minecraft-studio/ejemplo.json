@@ -1,0 +1,15 @@
+[
+ [0, 2, "Primer plano. Apago el farol y aparece un escalón."],
+ [2, 5, "Plano fijo. La luz vuelve y el peldaño desaparece."],
+ [5, 9, "Detalle. Marco la pared a la altura del apoyo."],
+ [9, 13, "Perfil. A oscuras subo el primer peldaño."],
+ [13, 17, "Contrapicado. Descubro la salida sobre mi cabeza."],
+ [17, 21, "Subjetiva. Enciendo para ver y empiezo a caer."],
+ [21, 25, "Detalle. Suelto el farol antes de tocar el suelo."],
+ [25, 29, "General. Al apagarse reaparece la escalera."],
+ [29, 34, "Travelling lateral. Subo guiándome por las marcas."],
+ [34, 38, "Cenital. Veo otra mano buscando el farol abajo."],
+ [38, 42, "Plano medio. Salto hacia el borde antes del destello."],
+ [42, 46, "Detalle. Mis dedos agarran la cornisa al desaparecer el apoyo."],
+ [46, 50, "Contraplano. Desde arriba apago el segundo farol para ayudar."]
+]
