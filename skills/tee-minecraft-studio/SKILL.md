@@ -41,3 +41,21 @@ ffmpeg -v error -xerror -i final.mp4 -f null -
 ```
 
 Reproduce a 1× y 360 px. Revisa sincronía, primer y último cuadro, silencios, parpadeos y cortes. Entrega MP4, locución limpia, subtítulos, fichas y estado. Indica las pruebas omitidas.
+
+## Archivos incluidos y continuidad
+
+Resuelve scripts/ y ejemplo.json respecto a este SKILL.md. Ejecuta desde el directorio del vídeo. Usa Python 3.9+. En encargos de producción que usen los recursos de G5, ejecuta scripts/recursos.py antes del storyboard. Si existe offline/ con ambos ZIP, añade --offline offline. Si el proyecto ya tiene un catálogo válido, reutilízalo. El instalador guarda un índice de integridad en cada packs/<nombre>/index.json. Es un inventario de archivos. Construye el mapa de materiales del motor por separado.
+
+- Lee packs/classique/assets/minecraft/textures/ y conserva los .png.mcmeta. Anima cada secuencia con su duración en ticks a 20 ticks/s. Respeta cuadros explícitos, repeticiones y tiempos individuales. Para Weskerson resuelve identificadores de modelo desde assets/<namespace>/models y sus referencias parent y textures. Usa los pivotes de display según mano o inventario. Comprueba las rutas reales del índice antes de cargar.
+- En el storyboard registra cada frase como sujeto, verbo, objeto, segundo y evidencia visible. Usa esta ficha por corte.
+
+| Plano e intervalo | Voz y acción | Entrada → salida | Cámara y foco | Recursos y PNG | Revisado / pendiente |
+|---|---|---|---|---|---|
+| 01 · 0–2 s | Apagué el farol. Baja la mano. | Luz activa → primer peldaño | Perfil fijo, foco en el pie | Anotar modelo y captura | Comparar las dos luces |
+
+- Ejecuta scripts/revisar.py sobre el máster. Con --clip solo exige vídeo H.264 vertical decodificable. Guarda el resultado junto a la revisión visual.
+- Acredita Classique de truyty y [Weskerson’s 3D Items](https://modrinth.com/resourcepack/tools-and-utils). Mantén los recursos descargados fuera del repositorio. No publiques ZIP, claves ni voces privadas.
+
+## Skills complementarias
+
+Si están instaladas, usa $tee-minecraft-guion para historia y storyboard, $tee-minecraft-blender para mallas y actuación y $tee-minecraft-montaje para voz, subtítulos y exportación. Comparte planos.json, la toma aprobada y ESTADO.md entre etapas. Si solo se instaló esta carpeta, sigue el flujo anterior.

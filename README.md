@@ -20,10 +20,21 @@ En G5, el vidrio deja ver la cara de Tee mientras el bloque oscuro tapa parte de
 Pega esta petición en Codex y reinicia la sesión tras instalar.
 
 ```text
-$skill-installer instala https://github.com/JavierAbelDev/minecraft-shorts-codex/tree/main/skills/tee-minecraft-studio
+$skill-installer instala desde JavierAbelDev/minecraft-shorts-codex las cuatro carpetas
+skills/tee-minecraft-studio
+skills/tee-minecraft-guion
+skills/tee-minecraft-blender
+skills/tee-minecraft-montaje
 ```
 
-También puedes copiar la carpeta completa `skills/tee-minecraft-studio` a `.agents/skills/` de tu proyecto. Conserva cualquier versión personalizada que ya tengas.
+También puedes copiar las cuatro carpetas de `skills/` a `.agents/skills/` de tu proyecto. Conserva cualquier versión personalizada que ya tengas.
+
+| Skill | Entrega |
+|---|---|
+| [Studio](skills/tee-minecraft-studio/SKILL.md) | Coordina el corto e instala los recursos |
+| [Guion](skills/tee-minecraft-guion/SKILL.md) | Locución, storyboard y tiempos |
+| [Blender](skills/tee-minecraft-blender/SKILL.md) | Utilería, actuación y pruebas de cámara |
+| [Montaje](skills/tee-minecraft-montaje/SKILL.md) | Mezcla, subtítulos y MP4 |
 
 ## Primer encargo
 
@@ -43,3 +54,21 @@ python skills/tee-minecraft-studio/scripts/planos.py skills/tee-minecraft-studio
 El comando imprime los intervalos en fotogramas y detecta huecos o solapamientos. Para producir vídeo necesitas un proyecto 3D compatible, recursos autorizados, locución y FFmpeg. La skill aporta instrucciones y herramientas de planificación. El motor, la skin de Tee, las voces y los paquetes de texturas se obtienen por separado.
 
 Proyecto independiente de Javier Abel. Sin afiliación con Mojang ni Microsoft.
+
+## Recursos de G5
+
+Desde la raíz del proyecto descargado, ejecuta con Python 3.9+ o pide a Codex que lo haga. Requiere Internet la primera vez.
+
+```sh
+python skills/tee-minecraft-studio/scripts/recursos.py
+```
+
+Se instalan 6.067 archivos de [Classique de truyty](https://mediafilez.forgecdn.net/files/10362/961/texture-pack-classique-26.4-and-below.zip) y [Weskerson’s 3D Items](https://modrinth.com/resourcepack/tools-and-utils) en `packs/`. Cada ZIP se comprueba con SHA-512 antes de extraer. Una segunda ejecución verifica los archivos locales. Conserva los créditos y consulta las condiciones de los autores antes de publicar. Los paquetes quedan fuera de Git.
+
+Si ya tienes ambos ZIP originales, añade `--offline offline` al comando y colócalos en la carpeta `offline/` con estos nombres.
+
+- `texture-pack-classique-26.4-and-below.zip`
+- `Weskerson's 3D Items.zip`
+
+Para comprobar el máster ejecuta `python skills/tee-minecraft-studio/scripts/revisar.py final.mp4`. Requiere FFmpeg y ffprobe. Para los extractos de esta galería añade `--clip`.
+
