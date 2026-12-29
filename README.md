@@ -7,7 +7,7 @@
   <a href="skills/tee-minecraft-studio/SKILL.md">Leer la guía</a>
 </p>
 
-**Tee pidió una casa a prueba de explosiones. Se olvidó de pedir una puerta.** Mira el [anuncio de 48 segundos](#tráiler) y prueba el mismo proceso con tu propia historia. Aquí tienes las cuatro skills que guían a Codex desde la primera línea del guion hasta el MP4 con voz y subtítulos.
+**¿Qué casa aguanta la explosión, la de madera o la de obsidiana?** Mira el [anuncio de 48 segundos](#tráiler) y prueba el mismo proceso con tu propia historia. Aquí tienes las cuatro skills que guían a Codex desde la primera línea del guion hasta el MP4 con voz y subtítulos.
 
 ## Instalar en Codex
 
@@ -90,7 +90,9 @@ El generador reconstruye la utilería con los paquetes instalados localmente. El
 
 [![Reproducir el tráiler de Minecraft Shorts con Codex](media/trailer.jpg)](https://github.com/JavierAbelDev/minecraft-shorts-codex/raw/refs/heads/main/media/promo.mp4)
 
-**[Ver o descargar el MP4](https://github.com/JavierAbelDev/minecraft-shorts-codex/raw/refs/heads/main/media/promo.mp4)** · 48 segundos · Voz sintética en español y subtítulos
+**[Ver o descargar el MP4](https://github.com/JavierAbelDev/minecraft-shorts-codex/raw/refs/heads/main/media/promo.mp4)** · 48 segundos · Locución sintética en español y subtítulos
+
+El roble viene de la plaza de aldea (`plains_meeting_point_3.nbt`) y la casa de `plains_small_house_3.nbt`. Para el búnker reutilicé la estructura de la casa con bloques de obsidiana. Las texturas del entorno vienen del paquete Classique.
 
 Una casa de madera, un búnker de obsidiana y una prueba que se sale de control. El anuncio tiene animación 3D original y una recreación de la interfaz de Codex. Los tres clips de la galería son ejemplos independientes.
 
