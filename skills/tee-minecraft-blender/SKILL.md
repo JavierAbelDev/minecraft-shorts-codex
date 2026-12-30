@@ -14,6 +14,10 @@ description: Prepara utilería, personajes y planos de Minecraft en Blender para
 
 ## Reglas de modelado de Tee
 
+Compara al dúo con las referencias autorizadas de G5 a 360 px antes del lote. Conserva la base de 32 px, caras, prendas, accesorios y agarres. Da el mismo nivel de detalle a corredores y secundarios. Comprueba que el encuadre deja comparar sus pistas sin recortar manos ni pies.
+
+En entregas como la del retoño, mira desde la cámara final a mitad del giro. Si la mano lo deja de perfil o el amigo lo tapa, ajusta muñeca o cámara y verifica el inventario tras el corte. En caminos con esquinas, comprueba el apoyo en el vértice y el espacio para la tapa del cofre. Para una estructura del juego registra la plantilla y versión de origen. Identifica por separado las islas y circuitos construidos para un reto.
+
 Consulta [los 32 planos y las medidas de G5](g5/referencias.json) y [las pruebas de producción](g5/pasos.jpg) como referencias. Los tiempos de las dos referencias de personaje son segundos del material de estudio. Sus nombres son identificadores de procedencia. Las imágenes fuente no se distribuyen. Para rodar otro episodio crea su propia ficha.
 
 Fija un fotograma y la misma cámara para los primeros seis pases. Repite cada control en entornos, edificios, personajes, vehículos, objetos y efectos según el plano. Registra evidencia y pendientes antes del render final. El proceso queda en la ficha interna.

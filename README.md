@@ -25,7 +25,7 @@ También puedes copiar las cuatro carpetas de `skills/` a `.agents/skills/` de t
 
 | Skill | Entrega |
 |---|---|
-| [Studio](skills/tee-minecraft-studio/SKILL.md) | Coordina el corto e instala los recursos |
+| [Studio](skills/tee-minecraft-studio/SKILL.md) | Coordina el corto, revisa planos y prepara portada y descripción |
 | [Guion](skills/tee-minecraft-guion/SKILL.md) | Locución, storyboard y tiempos |
 | [Blender](skills/tee-minecraft-blender/SKILL.md) | Utilería, actuación y pruebas de cámara |
 | [Montaje](skills/tee-minecraft-montaje/SKILL.md) | Mezcla, subtítulos y MP4 |
@@ -48,6 +48,18 @@ python skills/tee-minecraft-studio/scripts/planos.py skills/tee-minecraft-studio
 El comando imprime los intervalos en fotogramas y detecta huecos o solapamientos. Para producir vídeo necesitas un proyecto 3D compatible, recursos autorizados, locución y FFmpeg. La skill aporta instrucciones y herramientas de planificación. El motor, la skin de Tee, las voces y los paquetes de texturas se obtienen por separado.
 
 Proyecto independiente de Javier Abel. Sin afiliación con Mojang ni Microsoft.
+
+## Curiosidades con Tee y su amigo
+
+Las guías incorporan tres casos de producción. La carrera sobre nieve enseña a presentar las pistas, los cuadros a reservar la revelación y Skyblock a mantener la continuidad de objetos y movimientos. El perfil de voz se comprueba con una frase antes de producir el resto. Las referencias privadas permanecen en tu proyecto.
+
+Para revisar tu propio máster de 1440 × 2560 a 60 fps, usa el plan definitivo con el formato de [ejemplo.json](skills/tee-minecraft-studio/ejemplo.json). Ejecuta desde la raíz con Python 3.9+, FFmpeg 5.1+ y ffprobe.
+
+```sh
+python skills/tee-minecraft-studio/scripts/revisar.py final.mp4 --muestras planos.json control --riesgo 406 --riesgo 2200
+```
+
+Elige tus fotogramas de riesgo contando desde cero. El programa crea una carpeta nueva con capturas a 360 px del inicio, mitad y final de cada plano y los instantes extra. `control/indice.json` vincula cada PNG con su fotograma, tiempo y marcas. Si coinciden dos marcas, comparten imagen. Comprueba también el audio y el bucle a velocidad normal.
 
 ## Tres planos, tres decisiones
 

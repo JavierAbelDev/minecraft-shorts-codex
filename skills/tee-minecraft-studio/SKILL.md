@@ -1,11 +1,13 @@
 ---
 name: tee-minecraft-studio
-description: Crea y revisa cortos verticales 3D de Minecraft con Codex. Úsala para guiones en español latino, planos de Tee, utilería, animación, sincronía con voz, subtítulos y montaje MP4.
+description: Crea y revisa Shorts 3D de Minecraft con Tee y su amigo. Úsala para guiones de curiosidades en español latino, animación, voz, subtítulos, control de planos, montaje MP4, portadas y descripciones.
 ---
 
 # Dirección de cortos
 
 Lee ESTADO.md del proyecto si existe. Reanuda el primer plano pendiente. Registra versión, fuentes, pruebas, decisiones y siguiente paso al cerrar. Si solo se pide guion o revisión, respeta ese alcance.
+
+Si el proyecto usa Graphify, consulta el último cierre comparable y su diagnóstico de errores. Usa el índice local como apoyo. Convierte un fallo anterior en una prueba corta antes del lote. Con Ponytail en modo completo y Caveman, si están disponibles, limita los cambios a lo afectado y abrevia las notas técnicas. Conserva la naturalidad de la locución.
 
 ## Historia y tiempos
 
@@ -13,6 +15,8 @@ Lee ESTADO.md del proyecto si existe. Reanuda el primer plano pendiente. Registr
 - Trabaja en 9:16, de 45 a 115 s. Separa la locución limpia de indicaciones técnicas. Conserva las frases aprobadas. Fija la toma definitiva antes de ajustar cortes y gestos. Usa la voz aportada o un sintetizador autorizado. Comprueba presupuesto antes de gastar.
 - Divide cada acción por intención, mirada y respuesta. Usa ejemplo.json como esquema y ejecuta scripts/planos.py sobre el plan. Los tiempos son segundos absolutos. Si una palabra en w del intervalo [a,b] pasa a [t,n], estima t+(w-a)*(n-t)/(b-a) para b>a y corrige escuchando.
 - Guarda una ficha por plano con intervalo, frase, estado inicial y final, posición, mano, objeto, cámara, fuente, PNG real, pruebas y pendientes. Mantén un único mapa del mundo y un inventario entre cortes.
+- En la serie de Tee comprueba el perfil autorizado de César de Coloso Nocturno si está configurado. Escucha una frase frente a la referencia antes del lote. Declara cualquier aproximación local. Conserva el locutor elegido y corrige solo las frases defectuosas.
+- Para curiosidades, da al público una elección comprobable en pantalla. Anota edición, versión y fuente de la mecánica. Distingue una construcción del reto de una estructura generada por el juego. Si preparas una serie, conserva el orden del calendario aprobado.
 
 ## Preparación y siete pases
 
@@ -40,7 +44,15 @@ Alinea efectos a los contactos. Mantén la voz inteligible. Integra subtítulos 
 ffmpeg -v error -xerror -i final.mp4 -f null -
 ```
 
-Reproduce a 1× y 360 px. Revisa sincronía, primer y último cuadro, silencios, parpadeos y cortes. Entrega MP4, locución limpia, subtítulos, fichas y estado. Indica las pruebas omitidas.
+Antes de codificar, revisa con subtítulos a 360 px el inicio, la mitad y el final de cada toma. Añade los instantes de contacto, oclusión, giro y revelación. Tras corregir, repite los cortes vecinos y cualquier plano que comparta el recurso.
+
+Reproduce el MP4 real a 1× y 360 px. Revisa gancho, sincronía, silencios, parpadeos, remate y retorno al primer cuadro. Entrega un solo máster, con locución limpia, subtítulos, fichas y estado aparte. Indica las pruebas omitidas. Registra toma o segundo, causa, corrección, evidencia, prueba para el próximo episodio y paso que se puede ahorrar. Si hay Graphify local, actualiza el cierre y el diagnóstico según el proyecto, sin promover hipótesis a reglas.
+
+## Portada y descripción
+
+Si piden solo la publicación gráfica, reutiliza el escenario y el rig aprobados. Elige el instante que plantea la decisión. Para la nieve, muestra los tres pares de botas. Para el pasadizo, encuadra la reacción y el cuadro sin revelar la ruta. Exporta PNG 9:16, por ejemplo 2160 × 3840, y comprueba a 360 px que el titular breve, las caras y la pista se distingan. Mantén intacto el máster salvo que pidan integrar la portada.
+
+Abre la descripción con la mecánica y la apuesta real del episodio. Invita a elegir con una pista visible y usa etiquetas pertinentes. Comprueba los detalles contra el guion definitivo. Distingue las hipótesis sobre retención de las métricas observadas y evita prometer viralidad o RPM.
 
 ## Archivos incluidos y continuidad
 
@@ -54,6 +66,7 @@ Resuelve scripts/ y ejemplo.json respecto a este SKILL.md. Ejecuta desde el dire
 | 01 · 0–2 s | Apagué el farol. Baja la mano. | Luz activa → primer peldaño | Perfil fijo, foco en el pie | Anotar modelo y captura | Comparar las dos luces |
 
 - Ejecuta scripts/revisar.py sobre el máster. Con --clip solo exige vídeo H.264 vertical decodificable. Guarda el resultado junto a la revisión visual.
+- Para revisar un máster de 60 fps con sus cortes definitivos, añade `--muestras planos.json control`. Usa una carpeta nueva. Añade `--riesgo 406` por cada instante extra, contando fotogramas desde cero. Consulta `control/indice.json` para localizar los PNG, sus tiempos y etiquetas. Las capturas complementan la reproducción a velocidad real.
 - Acredita Classique de truyty y [Weskerson’s 3D Items](https://modrinth.com/resourcepack/tools-and-utils). Mantén los recursos descargados fuera del repositorio. No publiques ZIP, claves ni voces privadas.
 
 ## Skills complementarias
